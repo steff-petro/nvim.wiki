@@ -1,8 +1,8 @@
-# Welcome to the nvim wiki!
+# Nvim wiki
 
 This repository contains configuration files for a neovim configuration.
 
-Installation instructions
+## Installation instructions
 
 To add it to a MacBook:
 
